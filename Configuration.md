@@ -1,21 +1,22 @@
 ### Example main config
 
 ```
-{
-  "blacklistConsole": false, # Will the command blacklist work?
-  "blacklistConsoleList": [ # Blacklist of console commands in the command reward.
-    "op",
-    "gamemode"
-  ]
-}
+# Will there be a blacklist of console commands to execute from the command reward?
+blacklist-console: false
+
+# All commands that will be banned.
+blacklist-console-list:
+  - op
+  - gamemode
 ```
 
 ### Example locale config
 
 ```
 {
-  "reload": "&e(!) Configs have been reloaded.",
-  "addKeyValue": "&e(!) You have added a key %key% value %value% to the player %player%.",
-  "playerNotFound": "&c(!) Player %player% not found."
+reload: '&e(!) Configs have been reloaded.'
+add-key-value: '&e(!) You have added a key %key% value %value% to the player %player%.'
+error-reload: '&c(!) Reload error, checking console and fixes config.'
+player-not-found: '&c(!) Player %player% not found.'
 }
 ```
