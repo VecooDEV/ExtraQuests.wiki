@@ -8,4 +8,4 @@ Command:
 * /extraquests reload - Reloading configs.
 
 Aliases:
-'equests'
+`equests`
